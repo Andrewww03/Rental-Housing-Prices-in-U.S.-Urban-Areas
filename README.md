@@ -1,5 +1,5 @@
 # Rental Housing Prices in U.S. Urban Areas  
-Stata | Status: Completed | License: Educational Use  
+Stata | Status: In progress | License: Educational Use  
 
 This project examines the determinants of rental housing prices in major U.S. urban areas using econometric modeling and regression analysis in Stata.  
 It was developed as part of my Econometrics coursework at **Washington State University Vancouver**, and it demonstrates my ability to perform data preparation, variable transformation, regression modeling, and statistical diagnostics.
